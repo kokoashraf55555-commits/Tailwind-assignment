@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.active{
+    @apply bg-black text-white
+}
